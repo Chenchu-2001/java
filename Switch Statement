@@ -1,0 +1,27 @@
+public class switchStatement {
+
+	public static void main(String[] args) {
+	       int i=5;
+	       switch(i){
+	       case 1:
+	    	   System.out.println("Chicken Biryani");
+	    	   break;
+	       case 2:
+	    	   System.out.println("Mutton Biryani");
+	    	   break;
+	       case 3:
+	    	   System.out.println("Fish Biryani");
+	    	   break;
+	       case 4:
+	    	   System.out.println("Egg Biryani");
+	    	   break;
+	       case 5:
+	    	   System.out.println("Chicken rice");
+	    	   break;
+	    default:
+	    	System.out.println("Veg rice");
+	    	
+
+}
+	}
+	}
